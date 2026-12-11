@@ -1,0 +1,15 @@
+flowchart TB
+  subgraph bots["Tus bots (cada uno con una rutina por hora)"]
+    direction LR
+    V["Bot Ventas"]
+    F["Bot Facturas"]
+    T["Bot Taller"]
+  end
+  F -- "cada bot escribe visto · falla · detalle" --> EC[("Estado en vivo<br/>Edge Config o endpoint JSON")]
+  V --> EC
+  T --> EC
+  EC -- "solo lectura" --> APP["Tablero Next.js en Vercel<br/>board.json + vistas.ts = la red y el dibujo"]
+  APP --> WEB["Navegador / PWA<br/>avenidas verdes, rojas y grises"]
+  APP -- "/api/widget + clave" --> WID["Widget iPhone · Android"]
+  WEB -. "botón orden (opcional)" .-> APP
+  APP -. "POST al webhook" .-> AS["Tu asistente"]

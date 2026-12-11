@@ -1,0 +1,88 @@
+{
+  "sesiones": {
+    "webmail": {
+      "estado": "viva",
+      "lastCheck": "-8m",
+      "desde": "-30h",
+      "evidencia": "Bandeja abierta, sin pantalla de login."
+    },
+    "portal": {
+      "estado": "viva",
+      "lastCheck": "-8m",
+      "desde": "-52h",
+      "evidencia": "Portal abierto con la lista de órdenes cargada."
+    }
+  },
+  "tuberias": {
+    "p:ctl": {
+      "visto": "-4h",
+      "chequeo": "-10m",
+      "falla": false,
+      "detalle": "Última corrida OK.",
+      "oks": 28,
+      "corridas": 30
+    },
+    "p:repo": {
+      "visto": "-20m",
+      "falla": false,
+      "detalle": "El asistente abrió el issue #12."
+    },
+    "p:cod": {
+      "visto": "-18m",
+      "falla": false,
+      "detalle": "El agente tomó el issue #12 y abrió un PR."
+    },
+    "p:apr": {
+      "visto": "-2d",
+      "falla": false,
+      "detalle": "Aprobaste el PR #10."
+    },
+    "p:vuelta": {
+      "visto": "-10m",
+      "falla": false,
+      "detalle": "El agente avisó que el PR #11 está listo."
+    },
+    "m-fact": {
+      "visto": "-2h",
+      "chequeo": "-1h",
+      "falla": false,
+      "detalle": "Procesó 14 facturas nuevas."
+    },
+    "p:wa": {
+      "visto": "-20m",
+      "chequeo": "-5m",
+      "falla": false,
+      "detalle": "Vinculado, se ve la lista de chats."
+    },
+    "m-ventas": {
+      "visto": "-35m",
+      "falla": false,
+      "detalle": "Cargó 6 pedidos sin errores."
+    },
+    "p:env": {
+      "visto": "-26h",
+      "falla": false,
+      "detalle": "Avisó 3 envíos ayer."
+    },
+    "p:prec": {
+      "visto": "-3h",
+      "falla": true,
+      "detalle": "3 precios no coinciden con la lista del proveedor."
+    },
+    "p:rep": {
+      "visto": "-5h",
+      "falla": false,
+      "detalle": "Reporte semanal listo."
+    },
+    "p:con": {
+      "visto": "-6h",
+      "falla": false,
+      "detalle": "Calendario y carpeta respondieron OK."
+    }
+  },
+  "contadores": {
+    "alertas_mes": 7
+  },
+  "fichas": {},
+  "listas": {}
+}

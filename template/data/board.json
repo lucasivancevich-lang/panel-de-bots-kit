@@ -1,0 +1,1016 @@
+{
+  "version": 1,
+  "title": "Panel de bots",
+  "updatedAt": "",
+  "updatedAtLabel": "ejemplo",
+  "progress": {
+    "pct": 60,
+    "done": 6,
+    "pending": 4,
+    "total": 10
+  },
+  "flowCounts": {
+    "ok": 0,
+    "risk": 0,
+    "stuck": 0
+  },
+  "palette": {
+    "done": "#8cff6a",
+    "pend": "#ffb020",
+    "red": "#ff5a5f"
+  },
+  "viewBox": "0 0 1000 630",
+  "groups": [],
+  "nodes": [
+    {
+      "id": "central",
+      "x": 0,
+      "y": 0,
+      "r": 30,
+      "lines": [
+        "Asistente",
+        "central"
+      ],
+      "colorKey": "core",
+      "item": "central",
+      "letter": "Asistente"
+    },
+    {
+      "id": "gestion",
+      "x": 0,
+      "y": 0,
+      "r": 30,
+      "lines": [
+        "Sistema",
+        "de gestión"
+      ],
+      "colorKey": "ges",
+      "item": "gestion"
+    },
+    {
+      "id": "control",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "Control",
+        "diario"
+      ],
+      "colorKey": "code",
+      "item": "control"
+    },
+    {
+      "id": "repo",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "Repositorio"
+      ],
+      "colorKey": "gh",
+      "item": "repo"
+    },
+    {
+      "id": "agente",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "Agente de",
+        "código"
+      ],
+      "colorKey": "agente",
+      "item": "agente"
+    },
+    {
+      "id": "vos",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "Vos"
+      ],
+      "colorKey": "vos",
+      "item": "vos"
+    },
+    {
+      "id": "webmail",
+      "x": 0,
+      "y": 0,
+      "r": 10,
+      "lines": [
+        "Email"
+      ],
+      "colorKey": "ope",
+      "item": "ses:webmail"
+    },
+    {
+      "id": "fact",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "Bot Facturas"
+      ],
+      "colorKey": "ope",
+      "item": "fact"
+    },
+    {
+      "id": "portal",
+      "x": 0,
+      "y": 0,
+      "r": 10,
+      "lines": [
+        "Portal web"
+      ],
+      "colorKey": "ope",
+      "item": "ses:portal"
+    },
+    {
+      "id": "taller",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "Bot Taller"
+      ],
+      "colorKey": "ope",
+      "item": "taller"
+    },
+    {
+      "id": "plan",
+      "x": 0,
+      "y": 0,
+      "r": 10,
+      "lines": [
+        "Planilla"
+      ],
+      "colorKey": "ope",
+      "item": "plan"
+    },
+    {
+      "id": "stock",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "Bot Stock"
+      ],
+      "colorKey": "ope",
+      "item": "stock"
+    },
+    {
+      "id": "wa",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "WhatsApp"
+      ],
+      "colorKey": "ges",
+      "item": "wa"
+    },
+    {
+      "id": "ventas",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "Bot Ventas"
+      ],
+      "colorKey": "ges",
+      "item": "ventas"
+    },
+    {
+      "id": "envios",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "Bot Envíos"
+      ],
+      "colorKey": "ges",
+      "item": "envios"
+    },
+    {
+      "id": "precios",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "Bot Precios"
+      ],
+      "colorKey": "ges",
+      "item": "precios"
+    },
+    {
+      "id": "reportes",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "Bot Reportes"
+      ],
+      "colorKey": "ges",
+      "item": "reportes"
+    },
+    {
+      "id": "conect",
+      "x": 0,
+      "y": 0,
+      "r": 14,
+      "lines": [
+        "Calendario",
+        "y archivos"
+      ],
+      "colorKey": "gh",
+      "item": "conect"
+    },
+    {
+      "id": "personal",
+      "x": 0,
+      "y": 0,
+      "r": 16,
+      "lines": [
+        "Personal"
+      ],
+      "colorKey": "per",
+      "item": "personal"
+    },
+    {
+      "id": "salud",
+      "x": 0,
+      "y": 0,
+      "r": 11,
+      "lines": [
+        "Bot Salud"
+      ],
+      "colorKey": "per",
+      "item": "salud"
+    },
+    {
+      "id": "agenda",
+      "x": 0,
+      "y": 0,
+      "r": 11,
+      "lines": [
+        "Bot Agenda"
+      ],
+      "colorKey": "per",
+      "item": "agenda"
+    },
+    {
+      "id": "gastos",
+      "x": 0,
+      "y": 0,
+      "r": 11,
+      "lines": [
+        "Bot Gastos"
+      ],
+      "colorKey": "per",
+      "item": "gastos"
+    },
+    {
+      "id": "viajes",
+      "x": 0,
+      "y": 0,
+      "r": 11,
+      "lines": [
+        "Bot Viajes"
+      ],
+      "colorKey": "per",
+      "item": "viajes"
+    },
+    {
+      "id": "ideas",
+      "x": 0,
+      "y": 0,
+      "r": 11,
+      "lines": [
+        "Bot Ideas"
+      ],
+      "colorKey": "dim",
+      "item": "ideas"
+    },
+    {
+      "id": "lecturas",
+      "x": 0,
+      "y": 0,
+      "r": 11,
+      "lines": [
+        "Bot Lecturas"
+      ],
+      "colorKey": "dim",
+      "item": "lecturas"
+    },
+    {
+      "id": "musica",
+      "x": 0,
+      "y": 0,
+      "r": 11,
+      "lines": [
+        "Bot Música"
+      ],
+      "colorKey": "dim",
+      "item": "musica"
+    },
+    {
+      "id": "recetas",
+      "x": 0,
+      "y": 0,
+      "r": 11,
+      "lines": [
+        "Bot Recetas"
+      ],
+      "colorKey": "dim",
+      "item": "recetas"
+    }
+  ],
+  "pipes": [
+    {
+      "id": "p:ctl",
+      "d": "",
+      "kind": "none",
+      "item": "control",
+      "w": 3,
+      "colorKey": "code",
+      "fuente": "Workflow de control (lista de corridas de GitHub Actions)",
+      "modo": "periodico",
+      "cada": 720
+    },
+    {
+      "id": "p:repo",
+      "d": "",
+      "kind": "none",
+      "item": "repo",
+      "w": 3,
+      "colorKey": "gh",
+      "fuente": "Issues del repositorio",
+      "modo": "evento"
+    },
+    {
+      "id": "p:cod",
+      "d": "",
+      "kind": "none",
+      "item": "agente",
+      "w": 3,
+      "colorKey": "agente",
+      "fuente": "Ejecuciones del agente de código",
+      "modo": "evento"
+    },
+    {
+      "id": "p:apr",
+      "d": "",
+      "kind": "none",
+      "item": "vos",
+      "w": 3,
+      "colorKey": "vos",
+      "fuente": "Pull requests que esperan tu aprobación",
+      "modo": "evento"
+    },
+    {
+      "id": "p:vuelta",
+      "d": "",
+      "kind": "none",
+      "item": "agente",
+      "w": 3,
+      "colorKey": "agente",
+      "fuente": "Aviso del agente cuando termina un PR",
+      "modo": "evento"
+    },
+    {
+      "id": "p:email",
+      "d": "",
+      "kind": "none",
+      "item": "ses:webmail",
+      "w": 3,
+      "colorKey": "ope",
+      "fuente": "Chequeo por hora de la conexión al webmail",
+      "modo": "periodico",
+      "cada": 90
+    },
+    {
+      "id": "m-fact",
+      "d": "",
+      "kind": "none",
+      "item": "fact",
+      "w": 3,
+      "colorKey": "ope",
+      "fuente": "Corrida diaria del Bot Facturas (18:00)",
+      "modo": "periodico",
+      "cada": 1500
+    },
+    {
+      "id": "p:portal",
+      "d": "",
+      "kind": "none",
+      "item": "ses:portal",
+      "w": 3,
+      "colorKey": "ope",
+      "fuente": "Chequeo por hora de la conexión al portal web",
+      "modo": "periodico",
+      "cada": 90
+    },
+    {
+      "id": "m-taller",
+      "d": "",
+      "kind": "none",
+      "item": "taller",
+      "w": 3,
+      "colorKey": "ope",
+      "fuente": "Sin monitor propio: se deriva de la conexión al portal web",
+      "deriva": [
+        "p:portal"
+      ]
+    },
+    {
+      "id": "p:plan",
+      "d": "",
+      "kind": "none",
+      "item": "plan",
+      "w": 3,
+      "colorKey": "ope",
+      "fuente": "Nadie reporta todavía datos de esta conexión: definí qué cuenta como dato y qué bot lo escribe."
+    },
+    {
+      "id": "m-stock",
+      "d": "",
+      "kind": "none",
+      "item": "stock",
+      "w": 3,
+      "colorKey": "ope",
+      "fuente": "Nadie reporta todavía datos de esta conexión: definí qué cuenta como dato y qué bot lo escribe."
+    },
+    {
+      "id": "p:wa",
+      "d": "",
+      "kind": "none",
+      "item": "wa",
+      "w": 3,
+      "colorKey": "ges",
+      "fuente": "Chequeo por hora de la conexión de WhatsApp",
+      "modo": "periodico",
+      "cada": 90
+    },
+    {
+      "id": "m-ventas",
+      "d": "",
+      "kind": "none",
+      "item": "ventas",
+      "w": 3,
+      "colorKey": "ges",
+      "fuente": "Rutina por hora del bot: escribe visto/falla/detalle en el estado.",
+      "modo": "periodico",
+      "cada": 90
+    },
+    {
+      "id": "p:env",
+      "d": "",
+      "kind": "none",
+      "item": "envios",
+      "w": 3,
+      "colorKey": "ges",
+      "fuente": "El Bot Envíos escribe cada vez que despacha algo",
+      "modo": "evento"
+    },
+    {
+      "id": "m-gest",
+      "d": "",
+      "kind": "none",
+      "item": "gestion",
+      "w": 3,
+      "colorKey": "ges",
+      "fuente": "Sin monitor propio: se deriva de lo que el asistente recibe y sube al sistema",
+      "deriva": [
+        "m-fact",
+        "m-taller"
+      ]
+    },
+    {
+      "id": "p:prec",
+      "d": "",
+      "kind": "none",
+      "item": "precios",
+      "w": 3,
+      "colorKey": "ges",
+      "fuente": "Corrida diaria del Bot Precios",
+      "modo": "periodico",
+      "cada": 1500
+    },
+    {
+      "id": "p:rep",
+      "d": "",
+      "kind": "none",
+      "item": "reportes",
+      "w": 3,
+      "colorKey": "ges",
+      "fuente": "El Bot Reportes escribe cuando arma un reporte",
+      "modo": "evento"
+    },
+    {
+      "id": "p:con",
+      "d": "",
+      "kind": "none",
+      "item": "conect",
+      "w": 3,
+      "colorKey": "gh",
+      "fuente": "Prueba diaria de lectura de calendario y archivos",
+      "modo": "periodico",
+      "cada": 1500
+    },
+    {
+      "id": "m-perbus",
+      "d": "",
+      "kind": "none",
+      "item": "personal",
+      "w": 3,
+      "colorKey": "per",
+      "fuente": "Nadie reporta todavía datos de esta conexión: definí qué cuenta como dato y qué bot lo escribe."
+    }
+  ],
+  "items": [
+    {
+      "id": "central",
+      "title": "Asistente central",
+      "kind": "ok",
+      "badge": "HUB",
+      "why": "Es el asistente que coordina a los bots: recibe lo que reportan, lo junta y lo manda al sistema de gestión.",
+      "steps": [
+        "Tocá una tubería para ver de dónde sale cada dato."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "gestion",
+      "title": "Sistema de gestión",
+      "kind": "ok",
+      "badge": "HUB",
+      "why": "Recibe facturas, órdenes de taller y pedidos. De acá la información fluye a las áreas de la empresa.",
+      "steps": [
+        "Si una tubería que entra está gris, revisá el bot que la alimenta."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "control",
+      "title": "Control diario del sitio",
+      "kind": "ok",
+      "badge": "OK",
+      "why": "Un workflow que corre varias veces por día y revisa que el sitio web ande. Cuenta corridas OK sobre el total.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": [
+        {
+          "action": "free_order",
+          "prefill": {
+            "texto": "Asistente, revisá las últimas corridas del control diario y contame si alguna falló. No cambies nada."
+          }
+        }
+      ]
+    },
+    {
+      "id": "repo",
+      "title": "Repositorio de código",
+      "kind": "ok",
+      "badge": "OK",
+      "why": "El asistente abre issues en el repositorio cuando pide un cambio de código.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "agente",
+      "title": "Agente de código",
+      "kind": "ok",
+      "badge": "OK",
+      "why": "Toma los issues, propone cambios en un PR y avisa al asistente cuando termina.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "vos",
+      "title": "Vos (aprobaciones)",
+      "kind": "none",
+      "badge": "SIN DATOS",
+      "why": "Los cambios importantes esperan tu aprobación. Nada se publica solo.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "ses:webmail",
+      "title": "Webmail · conexión",
+      "kind": "ok",
+      "badge": "VIVA",
+      "why": "Conexión que el bot de facturas mantiene abierta para leer los correos con comprobantes.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": [
+        {
+          "action": "revivir_conexion",
+          "prefill": {
+            "sesion": "webmail"
+          }
+        }
+      ],
+      "session": "webmail"
+    },
+    {
+      "id": "fact",
+      "title": "Bot Facturas",
+      "kind": "ok",
+      "badge": "OK",
+      "why": "Lee las facturas que llegan por email, las ordena y se las pasa al asistente una vez por día.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": [
+        {
+          "action": "free_order",
+          "prefill": {
+            "texto": "Asistente, contame qué facturas procesó hoy el Bot Facturas. No cambies nada."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ses:portal",
+      "title": "Portal web · conexión",
+      "kind": "ok",
+      "badge": "VIVA",
+      "why": "Conexión al portal web de proveedores que usa el Bot Taller.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": [
+        {
+          "action": "revivir_conexion",
+          "prefill": {
+            "sesion": "portal-proveedores"
+          }
+        }
+      ],
+      "session": "portal"
+    },
+    {
+      "id": "taller",
+      "title": "Bot Taller",
+      "kind": "ok",
+      "badge": "OK",
+      "why": "Baja las órdenes de taller del portal web y las manda al asistente. Su tubería se deriva de la conexión al portal.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "plan",
+      "title": "Planilla de stock",
+      "kind": "none",
+      "badge": "SIN DATOS",
+      "why": "Una planilla compartida con el stock. Todavía ningún bot reporta cuándo la leyó.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "stock",
+      "title": "Bot Stock",
+      "kind": "risk",
+      "badge": "ESPERA A VOS",
+      "why": "Debería comparar la planilla con el sistema, pero falta definir qué cuenta como dato.",
+      "steps": [
+        "Definí qué escribe el bot cuando termina (visto, falla, detalle).",
+        "Agregale una rutina que reporte cada hora."
+      ],
+      "risk": "Bajo",
+      "riskWhy": "Definirlo no cambia nada en el sistema.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "wa",
+      "title": "WhatsApp",
+      "kind": "ok",
+      "badge": "OK",
+      "why": "Conexión de WhatsApp que usa el Bot Ventas. Verde: vinculada. Rojo: pide volver a vincular.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "ventas",
+      "title": "Bot Ventas",
+      "kind": "ok",
+      "badge": "OK",
+      "why": "Toma los pedidos que llegan por WhatsApp y los carga en el sistema de gestión.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "envios",
+      "title": "Bot Envíos",
+      "kind": "none",
+      "badge": "SIN DATOS",
+      "why": "Avisa los envíos despachados. Reporta solo cuando hay envíos (tubería por evento).",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "precios",
+      "title": "Bot Precios",
+      "kind": "stuck",
+      "badge": "TRABADO",
+      "why": "Compara precios del sistema con la lista del proveedor. La última corrida encontró diferencias.",
+      "steps": [
+        "Tocá «Intentar reparar» para que el asistente te explique qué no coincide.",
+        "Nada se cambia hasta que lo apruebes."
+      ],
+      "risk": "Bajo",
+      "riskWhy": "Pedir el resumen no cambia precios.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "reportes",
+      "title": "Bot Reportes",
+      "kind": "none",
+      "badge": "SIN DATOS",
+      "why": "Arma un reporte semanal con lo que pasó en el sistema.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "conect",
+      "title": "Calendario y archivos",
+      "kind": "ok",
+      "badge": "OK",
+      "why": "Prueba diaria de que el asistente puede leer el calendario y la carpeta de archivos compartidos.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "personal",
+      "title": "Sala Personal",
+      "kind": "none",
+      "badge": "SIN DATOS",
+      "why": "Bots personales: salud, agenda, gastos y viajes. No reportan al tablero todavía.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "salud",
+      "title": "Bot Salud",
+      "kind": "none",
+      "badge": "SIN DATOS",
+      "why": "Recordatorios de turnos y entrenamientos.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "agenda",
+      "title": "Bot Agenda",
+      "kind": "none",
+      "badge": "SIN DATOS",
+      "why": "Ordena tu semana.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "gastos",
+      "title": "Bot Gastos",
+      "kind": "none",
+      "badge": "SIN DATOS",
+      "why": "Detecta suscripciones que no usás.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "viajes",
+      "title": "Bot Viajes",
+      "kind": "none",
+      "badge": "SIN DATOS",
+      "why": "Arma listas de equipaje y alertas de vuelos.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "ideas",
+      "title": "Bot Ideas",
+      "kind": "none",
+      "badge": "SIN SALA",
+      "why": "Todavía no está en ninguna sala.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "lecturas",
+      "title": "Bot Lecturas",
+      "kind": "none",
+      "badge": "SIN SALA",
+      "why": "Todavía no está en ninguna sala.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "musica",
+      "title": "Bot Música",
+      "kind": "none",
+      "badge": "SIN SALA",
+      "why": "Todavía no está en ninguna sala.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    },
+    {
+      "id": "recetas",
+      "title": "Bot Recetas",
+      "kind": "none",
+      "badge": "SIN SALA",
+      "why": "Todavía no está en ninguna sala.",
+      "steps": [
+        "Tocá «Más órdenes» si querés pedirle algo al asistente."
+      ],
+      "risk": "Sin riesgo",
+      "riskWhy": "Mirar no cambia nada.",
+      "owner": "Vos",
+      "actions": []
+    }
+  ],
+  "sessions": [
+    {
+      "id": "webmail",
+      "target": "webmail",
+      "name": "Webmail",
+      "bot": "Bot Facturas",
+      "estado": "sin_verificar",
+      "lastCheckLabel": "—",
+      "evidencia": "Sin chequeo todavía."
+    },
+    {
+      "id": "portal",
+      "target": "portal-proveedores",
+      "name": "Portal web",
+      "bot": "Bot Taller",
+      "estado": "sin_verificar",
+      "lastCheckLabel": "—",
+      "evidencia": "Sin chequeo todavía."
+    }
+  ],
+  "done": [
+    {
+      "area": "general",
+      "text": "Tablero publicado en Vercel",
+      "when": "lunes"
+    },
+    {
+      "area": "general",
+      "text": "Bot Ventas reportando cada hora",
+      "when": "martes"
+    },
+    {
+      "area": "general",
+      "text": "Bot Facturas reportando su corrida diaria",
+      "when": "martes"
+    },
+    {
+      "area": "general",
+      "text": "Widget en el celu",
+      "when": "miércoles"
+    },
+    {
+      "area": "general",
+      "text": "Conexiones vigiladas con chequeo por hora",
+      "when": "miércoles"
+    },
+    {
+      "area": "general",
+      "text": "Control diario del sitio contando corridas",
+      "when": "jueves"
+    }
+  ],
+  "pending": [
+    {
+      "text": "Definir qué reporta el Bot Stock",
+      "owner": "Vos",
+      "item": "stock"
+    },
+    {
+      "text": "Revisar las diferencias que encontró el Bot Precios",
+      "owner": "Vos",
+      "item": "precios"
+    },
+    {
+      "text": "Conectar la sala Personal al tablero",
+      "owner": "Vos",
+      "item": "personal"
+    },
+    {
+      "text": "Asignar sala a 4 bots sueltos",
+      "owner": "Vos"
+    }
+  ]
+}
